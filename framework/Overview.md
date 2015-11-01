@@ -1,3 +1,36 @@
-# Framework overview
+# Overview
+
+The Open Data Publishing Framework has been created to make the task of publishing Open Data simpler for organisations and individuals. It collects, categorises and presents best-practices, guidance and techniques across the lifecycle of an open data publication
+
+A view of the high level process is shown below
 
 ![Image of the Open Data Publishing Framework process](images/processmap.png)
+
+The framework is broken into three distinct blocks
+
+* __[Prepare][PREPARE]__ Understand motivations for publishing, engage stakeholders, assess potential use, investigate data
+* __[Roadmap][ROADMAP]__ Prioritise and plan publication
+* __[Execute][EXECUTE]__ Publish the data, roll out the processess for ongoing publication
+
+[PREPARE]: Prepare "Link to the Prepare phase page"
+[ROADMAP]: Roadmap "Link to the Roadmap phase page"
+[EXECUTE]: Execute "Link to the Execute phase page"
+
+## Design of the framework
+
+The framework is not intended to describe a prescriptive process. It should be considered a guide which helps you address critical factors in delivering a sustainable open data publishing project.
+
+
+
+## Inspiration
+
+The Open Data Publishing Framework has been inspired by the work carried out on the UK Government Service Design Manual by the Goverment Digital Services team.
+
+[GSDM]: https://www.gov.uk/service-manual "Link to the UK Government Service Design Manual"
+[GDS]: https://www.gov.uk/government/organisations/government-digital-service "Link to the Government Digital Service homepage"
+
+
+
+<!-- License -->
+
+> <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Open Data Publishing Framework</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/dringtech/odpf" property="cc:attributionName" rel="cc:attributionURL">Giles Dring</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
