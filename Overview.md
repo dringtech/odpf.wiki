@@ -12,9 +12,14 @@ The framework is broken into three distinct blocks
 * __[Roadmap][ROADMAP]__ Prioritise and plan publication
 * __[Execute][EXECUTE]__ Publish the data, roll out the processess for ongoing publication
 
+A key design point of the framework is that stakeholders should remain engaged in the delivery. This is highlighted by regular opportunties to present progress and gain feedback, especially as phases end.
+
+It is expected that the ODPF will be used in large organisations where it would be beneficial to build an internal open data publication capability. This is particularly true where either a large number of datasets need to be published or there are highly volatile datasets which must be published frequently. A [__Process Improvement__][PROCESSIMP] block contains guidance to help build this capability.
+
 [PREPARE]: Prepare "Link to the Prepare phase page"
 [ROADMAP]: Roadmap "Link to the Roadmap phase page"
 [EXECUTE]: Execute "Link to the Execute phase page"
+[PROCESSIMP]: Process%20Improvement "Link to the Process Improvement page"
 
 ## Design of the framework
 
@@ -22,9 +27,9 @@ The framework is not intended to describe a prescriptive process. It should be c
 
 
 
-## Inspiration
+### Inspiration
 
-The Open Data Publishing Framework has been inspired by the work carried out on the UK Government Service Design Manual by the Goverment Digital Services team.
+The Open Data Publishing Framework has been inspired, in part, by the work carried out on the [UK Government Service Design Manual][GSDM] by the [Goverment Digital Services][GDS] team.
 
 [GSDM]: https://www.gov.uk/service-manual "Link to the UK Government Service Design Manual"
 [GDS]: https://www.gov.uk/government/organisations/government-digital-service "Link to the Government Digital Service homepage"
