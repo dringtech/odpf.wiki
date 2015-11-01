@@ -1,3 +1,3 @@
 # Framework overview
 
-This page will include the image.
+![Image of the Open Data Publishing Framework process][images/processmap.png]
