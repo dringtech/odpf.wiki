@@ -16,27 +16,30 @@ A key design point of the framework is that stakeholders should remain engaged i
 
 It is expected that the ODPF will be used in large organisations where it would be beneficial to build an internal open data publication capability. This is particularly true where either a large number of datasets need to be published or there are highly volatile datasets which must be published frequently. A [__Process Improvement__][PROCESSIMP] block contains guidance to help build this capability.
 
-[PREPARE]: Prepare "Link to the Prepare phase page"
-[ROADMAP]: Roadmap "Link to the Roadmap phase page"
-[EXECUTE]: Execute "Link to the Execute phase page"
-[PROCESSIMP]: Process%20Improvement "Link to the Process Improvement page"
+[PREPARE]: Prepare "Link to the Prepare phase page on this wiki"
+[ROADMAP]: Roadmap "Link to the Roadmap phase page on this wiki"
+[EXECUTE]: Execute "Link to the Execute phase page on this wiki"
+[PROCESSIMP]: Process%20Improvement "Link to the Process Improvement page on this wiki"
 
 ## Design of the framework
 
 The framework is not intended to describe a prescriptive process. It should be considered a guide which helps you address critical factors in delivering a sustainable open data publishing project.
 
+Organisations and individuals are expected and encouraged to customise and tailor the contents of the framework. It would be foolhardy to expect that a _one size fits all_ framework could be created, given the wide variety of contexts for Open Data publishing.
 
+It is also improbable that the framework will ever capture all topics and best practice required by every situation - contributions are welcomed from the users of the framework. See the [__'contributing'__ page][CONTRIBUTING] for further details.
+
+[CONTRIBUTING]: Contributing "Link to the Contributing page on this wiki"
 
 ### Inspiration
 
-The Open Data Publishing Framework has been inspired, in part, by the work carried out on the [UK Government Service Design Manual][GSDM] by the [Goverment Digital Services][GDS] team.
-More focus has been given to the up-front planning, on the assumption that successful Open Data publication requires more effort in stakeholder alignment (certainly during early projects), and the actual publication is relatively trivial. Consequently, extra emphasis is given to Service Design discovery work, with the Execute phase containing the Beta and Live phases. Alpha phases, if they exist at all, are limited to internal Proof of Concept visualisations within the overall discovery phase.
+The Open Data Publishing Framework has been inspired, in part, by the work carried out on the [UK Government Service Design Manual][GSDM] by the [Government Digital Services][GDS] team.
 
+![Image of the Government Service Design Manual phase model, showing elongated discovery phase][PHASEMAPPING]
+
+More focus has been given to the up-front planning, on the assumption that successful Open Data publication requires more effort in stakeholder alignment (certainly during early projects), and that actual publication is comparatively trivial. Consequently, extra emphasis is given to Service Design discovery work, with the Execute phase containing the Beta and Live phases. Alpha phases, if they exist at all, are limited to internal Proof of Concept visualisations within the overall discovery phase.
+
+
+[PHASEMAPPING]: images/phasemapping.png
 [GSDM]: https://www.gov.uk/service-manual "Link to the UK Government Service Design Manual"
 [GDS]: https://www.gov.uk/government/organisations/government-digital-service "Link to the Government Digital Service homepage"
-
-
-
-<!-- License -->
-
-> <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Open Data Publishing Framework</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/dringtech/odpf" property="cc:attributionName" rel="cc:attributionURL">Giles Dring</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
