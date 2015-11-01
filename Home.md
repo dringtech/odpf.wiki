@@ -7,7 +7,7 @@ Welcome to the Open Data Publishing Framework (ODPF) wiki!
 This wiki contains a working draft of the Open Data Publishing Framework. This framework aims to streamline the process of publishing Open Data by presenting a structured approach which collects and organises best practice and guidance.
 The framework is designed to be tailored and customised to meet the needs of organisations and individuals. Visit the [Overview page][OVERVIEW] to read more.
 
-[OVERVIEW]: framework/Overview "Link to the overview page"
+[OVERVIEW]: Overview "Link to the overview page"
 
 
 <!-- License -->
