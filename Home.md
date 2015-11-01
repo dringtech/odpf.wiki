@@ -14,6 +14,8 @@ There are many benefits to Open Data publication, but it can sometimes feel daun
 
 ![Image of the Open Data Elephant][ODNELLY]
 
+[ODNELLY]: images/opendataelephant.png
+
 Concerns include
 
 * Ownership and Provenance
@@ -31,6 +33,6 @@ The Open Data Elephant visually represents these concerns, by analogy to [the st
 
 Another elephant-related issue is the means by which one eats it. Extending the analogy past breaking point, when publishing open data, we must start somewhere. Another aim of the Open Data Publishing Framework is to guide publishing teams in an appropriate order of tasks. What are the important things to resolve early on in the life of a project and which elements can be left until later.
 
-[ODNELLY]: images/opendataelephant.png "Open Data is like an elephant. It looks and feels different depending on who you ask, and it can take a while to eat."
+"Open Data is like an elephant. It looks and feels different depending on who you ask, and it can take a while to eat."
 [BLINDMENELEPHANT]: https://en.wikipedia.org/wiki/Blind_men_and_an_elephant "Link to the story of the blind men and an elephant on English Wikipedia"
 [EATINGELEPHANT]: https://simple.wikiquote.org/wiki/Creighton_Abrams "Link to the Wikiquote page for Creighton Abrams"
