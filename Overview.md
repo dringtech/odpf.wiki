@@ -30,6 +30,7 @@ The framework is not intended to describe a prescriptive process. It should be c
 ### Inspiration
 
 The Open Data Publishing Framework has been inspired, in part, by the work carried out on the [UK Government Service Design Manual][GSDM] by the [Goverment Digital Services][GDS] team.
+More focus has been given to the up-front planning, on the assumption that successful Open Data publication requires more effort in stakeholder alignment (certainly during early projects), and the actual publication is relatively trivial. Consequently, extra emphasis is given to Service Design discovery work, with the Execute phase containing the Beta and Live phases. Alpha phases, if they exist at all, are limited to internal Proof of Concept visualisations within the overall discovery phase.
 
 [GSDM]: https://www.gov.uk/service-manual "Link to the UK Government Service Design Manual"
 [GDS]: https://www.gov.uk/government/organisations/government-digital-service "Link to the Government Digital Service homepage"
