@@ -3,13 +3,14 @@
 This page contains information about the ODI pre-summit workshop held on
 2nd November 2015 at Arup's offices in London.
 
+# Keep in touch
+
 <div>
 <img src="images/Freddie_OG.png" height="50px">
 <img src="images/MailChimp_Logo_NoBackground_Dark.png" height="50px">
 </div>
 If you're interested in keeping up-to-date with the latest news on the Open Data Publishing Framework, [sign up][SIGNUP] to the newsletter.
 
-[MAILCHIMP]:
 [SIGNUP]: http://eepurl.com/bEwVwr "Link to sign-up for the ODPF newsletter"
 
 ## Material presented
