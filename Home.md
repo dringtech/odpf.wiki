@@ -15,7 +15,7 @@ There are many benefits to Open Data publication, but it can sometimes feel daun
 
 ![Image of the Open Data Elephant][ODNELLY]
 
-[ODNELLY]: https://github.com/dringtech/odpf/wiki/images/opendataelephant.png "Open Data is like an elephant. It looks and feels different depending on who you ask, and it can take a while to eat."
+[ODNELLY]: https://raw.githubusercontent.com/dringtech/odpf/master/images/opendataelephant.png "Open Data is like an elephant. It looks and feels different depending on who you ask, and it can take a while to eat."
 
 Concerns include
 

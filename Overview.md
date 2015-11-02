@@ -4,7 +4,9 @@ The Open Data Publishing Framework has been created to make the task of publishi
 
 A view of the high level process is shown below
 
-![Image of the Open Data Publishing Framework process](images/processmap.png)
+![Image of the Open Data Publishing Framework process][PROCESSMAP]
+
+[PROCESSMAP]: https://raw.githubusercontent.com/dringtech/odpf/master/images/processmap.png
 
 The framework is broken into three distinct blocks
 
@@ -40,6 +42,6 @@ The Open Data Publishing Framework has been inspired, in part, by the work carri
 More focus has been given to the up-front planning, on the assumption that successful Open Data publication requires more effort in stakeholder alignment (certainly during early projects), and that actual publication is comparatively trivial. Consequently, extra emphasis is given to Service Design discovery work, with the Execute phase containing the Beta and Live phases. Alpha phases, if they exist at all, are limited to internal Proof of Concept visualisations within the overall discovery phase.
 
 
-[PHASEMAPPING]: images/phasemapping.png
+[PHASEMAPPING]: https://raw.githubusercontent.com/dringtech/odpf/master/images/phasemapping.png
 [GSDM]: https://www.gov.uk/service-manual "Link to the UK Government Service Design Manual"
 [GDS]: https://www.gov.uk/government/organisations/government-digital-service "Link to the Government Digital Service homepage"
