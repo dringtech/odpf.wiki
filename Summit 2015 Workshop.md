@@ -13,8 +13,7 @@ The [workshop presentation][PRESENTATION] contains a brief overview of the Open 
 ## Keep in touch
 
 <div>
-[<img src="images/Freddie_OG.png" height="50px">
-<img src="images/MailChimp_Logo_NoBackground_Dark.png" height="50px">][SIGNUP]
+[<img src="images/Freddie_OG.png" height="50px"><img src="images/MailChimp_Logo_NoBackground_Dark.png" height="50px">][SIGNUP]
 </div>
 If you're interested in keeping up-to-date with the latest news on the Open Data Publishing Framework, [sign up][SIGNUP] to the newsletter.
 
