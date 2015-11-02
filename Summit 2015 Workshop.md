@@ -12,6 +12,6 @@ If you're interested in keeping up-to-date with the latest news on the Open Data
 The [workshop presentation][PRESENTATION] contains a brief overview of the Open Data Publishing challenge, and a [short handout][HANDOUT] provides an overview of the Open Data Publishing Framework.
 
 [PRESENTATION]: https://raw.githubusercontent.com/dringtech/odpf/master/material/Taking%20the%20Pain%20out%20of%20Open%20Data%20publishing%20V2.pdf
-[HANDOUT]: https://raw.githubusercontent.com/dringtech/odpf/master/material/Open%20Data@20Publishing%20framework%20Handouts.pdf
+[HANDOUT]: https://raw.githubusercontent.com/dringtech/odpf/master/material/Open%20Data%20Publishing%20framework%20Handouts.pdf
 
 This page will contain captured material generated during the workshop.
