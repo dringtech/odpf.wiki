@@ -5,3 +5,4 @@
    * [Execute](Execute)
 * Workshops
    * [ODI Pre-summit Training Day 2015](Summit 2015 Workshop)
+* [Contributing](Contributing)
